@@ -38,4 +38,4 @@ const connectionString = process.env.CONNECTION_STRING;
 mongoose
   .connect(connectionString)
   .then(() => console.log("Connected to Mongo DB ^_^"))
-  .catch((error) => log(error));
+  .catch((error) => console.log(error));
