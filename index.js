@@ -33,9 +33,19 @@ app.listen(port, () => {
   console.log(`App Listing on Port ${port}`);
 });
 
+
 const connectionString = process.env.CONNECTION_STRING;
 
-mongoose
-  .connect(connectionString)
-  .then(() => console.log("Connected to Mongo DB ^_^"))
-  .catch((error) => console.log(error));
+const connectDatabase = async () => {
+    try {      
+        await mongoose.connect(connectionString)
+        .then(() => console.log("Connected to Mongo DB ^_^"))
+        
+    } catch (err) {
+        console.log(err)
+    }
+}
+connectDatabase()
+
+
+
