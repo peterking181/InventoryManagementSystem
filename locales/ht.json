@@ -1,0 +1,10 @@
+{
+    "BookNameRequired": "Non liv la obligatwa",
+    "BookNameLengthValidation": "Non liv la dwe genyen ant 2 ak 100 karaktè",
+    "PriceRequired": "Pri a obligatwa",
+    "PriceRangeValidation": "Pri a dwe ant 1 ak 1000",
+    "StockRequired": "Kantite an stock obligatwa",
+    "StockRangeValidation": "Kantite an stock dwe ant 1 ak 200",
+    "ImageRequired": "URL imaj la obligatwa",
+    "ImageUrlValidation": "URL la dwe valab"
+  }
